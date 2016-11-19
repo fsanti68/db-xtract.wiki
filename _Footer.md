@@ -1,1 +1,0 @@
-[Documentation](https://github.com/fsanti68/db-xtract/blob/master/doc/index.html)
